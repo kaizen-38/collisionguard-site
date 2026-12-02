@@ -83,9 +83,13 @@ function refreshTooltip() {
 }
 
 function wireTarget(target, title, lines, index) {
-  target.type = "button";
-  target.dataset.chartValue = index;
-  target.setAttribute("aria-label", [title, ...lines].join(". "));
+  if (target instanceof HTMLButtonElement) {
+    target.type = "button";
+    target.dataset.chartValue = index;
+    target.setAttribute("aria-label", [title, ...lines].join(". "));
+  } else {
+    target.setAttribute("aria-hidden", "true");
+  }
   target.addEventListener("pointerenter", (event) => {
     if (event.pointerType === "mouse") showTooltip(target, title, lines, event);
   });
@@ -123,10 +127,10 @@ function chartKeyboard(group, stops) {
   });
 }
 
-function hotspot(location, title, lines, index) {
+function hotspot(location, title, lines, index, primary) {
   const [x, y, right, bottom] = location;
   const isPoint = location.length === 2;
-  const target = wireTarget(node("button", "chart-hit"), title, lines, index);
+  const target = wireTarget(node(primary ? "button" : "span", "chart-hit"), title, lines, index);
   target.style.left = 100 * (isPoint ? x : (x + right) / 2) + "%";
   target.style.top = 100 * (isPoint ? y : (y + bottom) / 2) + "%";
   if (!isPoint) {
@@ -146,8 +150,7 @@ async function enableFigure(container) {
   image.before(frame);
   frame.append(image);
   const stops = values.map(({title, lines, locations}, index) => {
-    const marks = locations.map((location) => hotspot(location, title, lines, index));
-    for (const mark of marks.slice(1)) mark.tabIndex = -1;
+    const marks = locations.map((location, markIndex) => hotspot(location, title, lines, index, markIndex === 0));
     frame.append(...marks);
     return marks[0];
   });
