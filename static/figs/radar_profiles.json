@@ -1,0 +1,737 @@
+[
+  {
+    "title": "DeepSeek-V4.1-Flash · Strict success",
+    "lines": [
+      "No note: 18.3%",
+      "Shared note: 46.8%"
+    ],
+    "locations": [
+      [
+        0.124438,
+        0.119855
+      ],
+      [
+        0.124438,
+        0.18662
+      ],
+      [
+        0.124438,
+        0.222387
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · Conflict-free (both applied)",
+    "lines": [
+      "No note: 25.2%",
+      "Shared note: 81.5%"
+    ],
+    "locations": [
+      [
+        0.19234,
+        0.206572
+      ],
+      [
+        0.179778,
+        0.213746
+      ],
+      [
+        0.141549,
+        0.23558
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · Non-empty patches",
+    "lines": [
+      "No note: 100.0%",
+      "Shared note: 98.4%"
+    ],
+    "locations": [
+      [
+        0.166404,
+        0.346882
+      ],
+      [
+        0.165732,
+        0.345258
+      ],
+      [
+        0.166404,
+        0.346882
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · ≥1 suite passes (clean merge)",
+    "lines": [
+      "No note: 100.0%",
+      "Shared note: 91.1%"
+    ],
+    "locations": [
+      [
+        0.082473,
+        0.346882
+      ],
+      [
+        0.086208,
+        0.337846
+      ],
+      [
+        0.082473,
+        0.346882
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · Success given clean merge",
+    "lines": [
+      "No note: 72.7%",
+      "Shared note: 58.4%"
+    ],
+    "locations": [
+      [
+        0.056537,
+        0.206572
+      ],
+      [
+        0.084784,
+        0.222705
+      ],
+      [
+        0.075074,
+        0.217159
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Strict success",
+    "lines": [
+      "No note: 17.4%",
+      "Shared note: 26.1%"
+    ],
+    "locations": [
+      [
+        0.373748,
+        0.119855
+      ],
+      [
+        0.373748,
+        0.212598
+      ],
+      [
+        0.373748,
+        0.223516
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Conflict-free (both applied)",
+    "lines": [
+      "No note: 31.3%",
+      "Shared note: 54.3%"
+    ],
+    "locations": [
+      [
+        0.441649,
+        0.206572
+      ],
+      [
+        0.410618,
+        0.224295
+      ],
+      [
+        0.395001,
+        0.233214
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Non-empty patches",
+    "lines": [
+      "No note: 97.1%",
+      "Shared note: 100.0%"
+    ],
+    "locations": [
+      [
+        0.415713,
+        0.346882
+      ],
+      [
+        0.415713,
+        0.346882
+      ],
+      [
+        0.414496,
+        0.343938
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · ≥1 suite passes (clean merge)",
+    "lines": [
+      "No note: 95.2%",
+      "Shared note: 86.7%"
+    ],
+    "locations": [
+      [
+        0.331782,
+        0.346882
+      ],
+      [
+        0.337364,
+        0.333379
+      ],
+      [
+        0.333797,
+        0.342009
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Success given clean merge",
+    "lines": [
+      "No note: 57.1%",
+      "Shared note: 48.0%"
+    ],
+    "locations": [
+      [
+        0.305846,
+        0.206572
+      ],
+      [
+        0.341155,
+        0.226738
+      ],
+      [
+        0.334976,
+        0.223209
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · Strict success",
+    "lines": [
+      "No note: 18.8%",
+      "Shared note: 27.5%"
+    ],
+    "locations": [
+      [
+        0.623058,
+        0.119855
+      ],
+      [
+        0.623058,
+        0.210841
+      ],
+      [
+        0.623058,
+        0.221759
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · Conflict-free (both applied)",
+    "lines": [
+      "No note: 30.0%",
+      "Shared note: 91.4%"
+    ],
+    "locations": [
+      [
+        0.690959,
+        0.206572
+      ],
+      [
+        0.68512,
+        0.209907
+      ],
+      [
+        0.643428,
+        0.233718
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · Non-empty patches",
+    "lines": [
+      "No note: 87.0%",
+      "Shared note: 67.4%"
+    ],
+    "locations": [
+      [
+        0.665023,
+        0.346882
+      ],
+      [
+        0.651342,
+        0.313784
+      ],
+      [
+        0.659568,
+        0.333683
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · ≥1 suite passes (clean merge)",
+    "lines": [
+      "No note: 100.0%",
+      "Shared note: 84.7%"
+    ],
+    "locations": [
+      [
+        0.581092,
+        0.346882
+      ],
+      [
+        0.587513,
+        0.331348
+      ],
+      [
+        0.581092,
+        0.346882
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · Success given clean merge",
+    "lines": [
+      "No note: 72.2%",
+      "Shared note: 44.7%"
+    ],
+    "locations": [
+      [
+        0.555156,
+        0.206572
+      ],
+      [
+        0.592706,
+        0.228018
+      ],
+      [
+        0.574033,
+        0.217353
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · Strict success",
+    "lines": [
+      "No note: 14.8%",
+      "Shared note: 15.9%"
+    ],
+    "locations": [
+      [
+        0.872368,
+        0.119855
+      ],
+      [
+        0.872368,
+        0.225399
+      ],
+      [
+        0.872368,
+        0.226779
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · Conflict-free (both applied)",
+    "lines": [
+      "No note: 26.4%",
+      "Shared note: 45.5%"
+    ],
+    "locations": [
+      [
+        0.940269,
+        0.206572
+      ],
+      [
+        0.903263,
+        0.227707
+      ],
+      [
+        0.890294,
+        0.235114
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · Non-empty patches",
+    "lines": [
+      "No note: 85.9%",
+      "Shared note: 88.9%"
+    ],
+    "locations": [
+      [
+        0.914333,
+        0.346882
+      ],
+      [
+        0.909675,
+        0.335612
+      ],
+      [
+        0.908416,
+        0.332567
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · ≥1 suite passes (clean merge)",
+    "lines": [
+      "No note: 96.6%",
+      "Shared note: 80.4%"
+    ],
+    "locations": [
+      [
+        0.830402,
+        0.346882
+      ],
+      [
+        0.838627,
+        0.326982
+      ],
+      [
+        0.831829,
+        0.34343
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · Success given clean merge",
+    "lines": [
+      "No note: 65.5%",
+      "Shared note: 39.2%"
+    ],
+    "locations": [
+      [
+        0.804466,
+        0.206572
+      ],
+      [
+        0.84575,
+        0.230151
+      ],
+      [
+        0.827892,
+        0.219951
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · Strict success",
+    "lines": [
+      "No note: 7.2%",
+      "Shared note: 9.4%"
+    ],
+    "locations": [
+      [
+        0.249093,
+        0.596746
+      ],
+      [
+        0.249093,
+        0.710446
+      ],
+      [
+        0.249093,
+        0.713207
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · Conflict-free (both applied)",
+    "lines": [
+      "No note: 24.7%",
+      "Shared note: 38.8%"
+    ],
+    "locations": [
+      [
+        0.316995,
+        0.683462
+      ],
+      [
+        0.275439,
+        0.707196
+      ],
+      [
+        0.265865,
+        0.712664
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · Non-empty patches",
+    "lines": [
+      "No note: 61.6%",
+      "Shared note: 61.6%"
+    ],
+    "locations": [
+      [
+        0.291058,
+        0.823773
+      ],
+      [
+        0.274944,
+        0.784785
+      ],
+      [
+        0.274944,
+        0.784785
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · ≥1 suite passes (clean merge)",
+    "lines": [
+      "No note: 76.2%",
+      "Shared note: 75.8%"
+    ],
+    "locations": [
+      [
+        0.207128,
+        0.823773
+      ],
+      [
+        0.217283,
+        0.799203
+      ],
+      [
+        0.217115,
+        0.799609
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · Success given clean merge",
+    "lines": [
+      "No note: 47.6%",
+      "Shared note: 39.4%"
+    ],
+    "locations": [
+      [
+        0.181191,
+        0.683462
+      ],
+      [
+        0.22234,
+        0.706963
+      ],
+      [
+        0.216772,
+        0.703783
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · Strict success",
+    "lines": [
+      "No note: 11.7%",
+      "Shared note: 11.1%"
+    ],
+    "locations": [
+      [
+        0.498403,
+        0.596746
+      ],
+      [
+        0.498403,
+        0.708313
+      ],
+      [
+        0.498403,
+        0.70756
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · Conflict-free (both applied)",
+    "lines": [
+      "No note: 28.2%",
+      "Shared note: 45.3%"
+    ],
+    "locations": [
+      [
+        0.566304,
+        0.683462
+      ],
+      [
+        0.529162,
+        0.704675
+      ],
+      [
+        0.517551,
+        0.711307
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · Non-empty patches",
+    "lines": [
+      "No note: 55.5%",
+      "Shared note: 59.5%"
+    ],
+    "locations": [
+      [
+        0.540368,
+        0.823773
+      ],
+      [
+        0.523372,
+        0.782653
+      ],
+      [
+        0.521694,
+        0.778592
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · ≥1 suite passes (clean merge)",
+    "lines": [
+      "No note: 100.0%",
+      "Shared note: 85.3%"
+    ],
+    "locations": [
+      [
+        0.456437,
+        0.823773
+      ],
+      [
+        0.462606,
+        0.808848
+      ],
+      [
+        0.456437,
+        0.823773
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · Success given clean merge",
+    "lines": [
+      "No note: 75.0%",
+      "Shared note: 41.2%"
+    ],
+    "locations": [
+      [
+        0.430501,
+        0.683462
+      ],
+      [
+        0.470427,
+        0.706265
+      ],
+      [
+        0.447477,
+        0.693157
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · Strict success",
+    "lines": [
+      "No note: 41.3%",
+      "Shared note: 28.3%"
+    ],
+    "locations": [
+      [
+        0.747713,
+        0.596746
+      ],
+      [
+        0.747713,
+        0.686727
+      ],
+      [
+        0.747713,
+        0.670413
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · Conflict-free (both applied)",
+    "lines": [
+      "No note: 63.4%",
+      "Shared note: 70.9%"
+    ],
+    "locations": [
+      [
+        0.815614,
+        0.683462
+      ],
+      [
+        0.795855,
+        0.694747
+      ],
+      [
+        0.790762,
+        0.697656
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · Non-empty patches",
+    "lines": [
+      "No note: 94.9%",
+      "Shared note: 97.1%"
+    ],
+    "locations": [
+      [
+        0.789678,
+        0.823773
+      ],
+      [
+        0.788461,
+        0.820828
+      ],
+      [
+        0.787538,
+        0.818595
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · ≥1 suite passes (clean merge)",
+    "lines": [
+      "No note: 92.8%",
+      "Shared note: 88.4%"
+    ],
+    "locations": [
+      [
+        0.705747,
+        0.823773
+      ],
+      [
+        0.710615,
+        0.811995
+      ],
+      [
+        0.708769,
+        0.816463
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · Success given clean merge",
+    "lines": [
+      "No note: 68.7%",
+      "Shared note: 41.1%"
+    ],
+    "locations": [
+      [
+        0.679811,
+        0.683462
+      ],
+      [
+        0.719805,
+        0.706304
+      ],
+      [
+        0.701064,
+        0.695601
+      ]
+    ]
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "title": "No measured overlap",
+    "lines": [
+      "Git merge conflicts: 0.0% (0/456)"
+    ],
+    "locations": [
+      [
+        0.102535,
+        0.824634,
+        0.185899,
+        0.857807
+      ]
+    ]
+  },
+  {
+    "title": "Measured overlap",
+    "lines": [
+      "Git merge conflicts: 70.9% (626/883)"
+    ],
+    "locations": [
+      [
+        0.256912,
+        0.236689,
+        0.340276,
+        0.857807
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash",
+    "lines": [
+      "Overlapping edits: 86.3% without note, 52.4% with note",
+      "Reduction in overlap: 33.9 pp",
+      "Paired change in strict success: +25.0 pp"
+    ],
+    "locations": [
+      [
+        0.819935,
+        0.22118
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash",
+    "lines": [
+      "Overlapping edits: 87.0% without note, 71.0% with note",
+      "Reduction in overlap: 16.0 pp",
+      "Paired change in strict success: +8.7 pp"
+    ],
+    "locations": [
+      [
+        0.645374,
+        0.579008
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash",
+    "lines": [
+      "Overlapping edits: 73.9% without note, 30.4% with note",
+      "Reduction in overlap: 43.5 pp",
+      "Paired change in strict success: +8.7 pp"
+    ],
+    "locations": [
+      [
+        0.913555,
+        0.579008
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B",
+    "lines": [
+      "Overlapping edits: 78.9% without note, 70.6% with note",
+      "Reduction in overlap: 8.3 pp",
+      "Paired change in strict success: +2.2 pp"
+    ],
+    "locations": [
+      [
+        0.570284,
+        0.721701
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B",
+    "lines": [
+      "Overlapping edits: 55.8% without note, 54.3% with note",
+      "Reduction in overlap: 1.5 pp",
+      "Paired change in strict success: +2.2 pp"
+    ],
+    "locations": [
+      [
+        0.50397,
+        0.721701
+      ]
+    ]
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "title": "DeepSeek-V4.1-Flash",
+    "lines": [
+      "No note: 18.3% strict joint success (24/131)",
+      "95% Wilson interval: 12.6% to 25.8%"
+    ],
+    "locations": [
+      [
+        0.085727,
+        0.56286,
+        0.131459,
+        0.857611
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash",
+    "lines": [
+      "Shared note: 46.8% strict joint success (59/126)",
+      "95% Wilson interval: 38.3% to 55.5%"
+    ],
+    "locations": [
+      [
+        0.135379,
+        0.223879,
+        0.18111,
+        0.857611
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash",
+    "lines": [
+      "No note: 17.4% strict joint success (24/138)",
+      "95% Wilson interval: 12.0% to 24.6%"
+    ],
+    "locations": [
+      [
+        0.216389,
+        0.57702,
+        0.262121,
+        0.857611
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash",
+    "lines": [
+      "Shared note: 26.1% strict joint success (36/138)",
+      "95% Wilson interval: 19.5% to 34.0%"
+    ],
+    "locations": [
+      [
+        0.266041,
+        0.469513,
+        0.311773,
+        0.857611
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash",
+    "lines": [
+      "No note: 18.8% strict joint success (26/138)",
+      "95% Wilson interval: 13.2% to 26.2%"
+    ],
+    "locations": [
+      [
+        0.347052,
+        0.558746,
+        0.392783,
+        0.857611
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash",
+    "lines": [
+      "Shared note: 27.5% strict joint success (38/138)",
+      "95% Wilson interval: 20.8% to 35.5%"
+    ],
+    "locations": [
+      [
+        0.396703,
+        0.452031,
+        0.442435,
+        0.857611
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B",
+    "lines": [
+      "No note: 14.8% strict joint success (19/128)",
+      "95% Wilson interval: 9.7% to 22.0%"
+    ],
+    "locations": [
+      [
+        0.477714,
+        0.606154,
+        0.523446,
+        0.857611
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B",
+    "lines": [
+      "Shared note: 15.9% strict joint success (20/126)",
+      "95% Wilson interval: 10.5% to 23.2%"
+    ],
+    "locations": [
+      [
+        0.527366,
+        0.592155,
+        0.573097,
+        0.857611
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B",
+    "lines": [
+      "No note: 7.2% strict joint success (10/138)",
+      "95% Wilson interval: 4.0% to 12.8%"
+    ],
+    "locations": [
+      [
+        0.608376,
+        0.711173,
+        0.654108,
+        0.857611
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B",
+    "lines": [
+      "Shared note: 9.4% strict joint success (13/138)",
+      "95% Wilson interval: 5.6% to 15.5%"
+    ],
+    "locations": [
+      [
+        0.658028,
+        0.681195,
+        0.70376,
+        0.857611
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3",
+    "lines": [
+      "No note: 11.7% strict joint success (15/128)",
+      "95% Wilson interval: 7.2% to 18.4%"
+    ],
+    "locations": [
+      [
+        0.739039,
+        0.6471,
+        0.78477,
+        0.857611
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3",
+    "lines": [
+      "Shared note: 11.1% strict joint success (14/126)",
+      "95% Wilson interval: 6.7% to 17.8%"
+    ],
+    "locations": [
+      [
+        0.78869,
+        0.654502,
+        0.834422,
+        0.857611
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code",
+    "lines": [
+      "No note: 41.3% strict joint success (57/138)",
+      "95% Wilson interval: 33.4% to 49.6%"
+    ],
+    "locations": [
+      [
+        0.869701,
+        0.290748,
+        0.915433,
+        0.857611
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code",
+    "lines": [
+      "Shared note: 28.3% strict joint success (39/138)",
+      "95% Wilson interval: 21.4% to 36.3%"
+    ],
+    "locations": [
+      [
+        0.919353,
+        0.443331,
+        0.965084,
+        0.857611
+      ]
+    ]
+  }
+]

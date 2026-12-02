@@ -1,0 +1,282 @@
+[
+  {
+    "title": "DeepSeek-V4.1-Flash · Observed-outcome oracle",
+    "lines": [
+      "Change vs. random: +11.0 pp",
+      "95% interval: +6.8 to +13.1 pp",
+      "Notes assigned: 11 of 44 pairs"
+    ],
+    "locations": [
+      [
+        0.488595,
+        0.14723
+      ],
+      [
+        0.430057,
+        0.13086,
+        0.518729,
+        0.1636
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · Counterfactual plan probing",
+    "lines": [
+      "Change vs. random: +4.9 pp",
+      "95% interval: +1.1 to +8.3 pp",
+      "Notes assigned: 11 of 44 pairs"
+    ],
+    "locations": [
+      [
+        0.40292,
+        0.249542
+      ],
+      [
+        0.349008,
+        0.233172,
+        0.450485,
+        0.265912
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · Probe-based failure risk",
+    "lines": [
+      "Change vs. random: +4.9 pp",
+      "95% interval: -2.6 to +8.9 pp",
+      "Notes assigned: 11 of 44 pairs"
+    ],
+    "locations": [
+      [
+        0.40292,
+        0.351854
+      ],
+      [
+        0.297199,
+        0.335484,
+        0.459025,
+        0.368223
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · Text-based failure risk",
+    "lines": [
+      "Change vs. random: -3.4 pp",
+      "95% interval: -8.1 to +1.4 pp",
+      "Notes assigned: 11 of 44 pairs"
+    ],
+    "locations": [
+      [
+        0.285117,
+        0.454165
+      ],
+      [
+        0.218586,
+        0.437795,
+        0.353122,
+        0.470535
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · Call-matched forecast",
+    "lines": [
+      "Change vs. random: +4.2 pp",
+      "95% interval: -2.0 to +10.4 pp",
+      "Notes assigned: 11 of 44 pairs"
+    ],
+    "locations": [
+      [
+        0.392211,
+        0.556477
+      ],
+      [
+        0.304542,
+        0.540107,
+        0.480354,
+        0.572847
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · T-learner",
+    "lines": [
+      "Change vs. random: +0.4 pp",
+      "95% interval: -4.9 to +5.6 pp",
+      "Notes assigned: 11 of 44 pairs"
+    ],
+    "locations": [
+      [
+        0.338664,
+        0.658789
+      ],
+      [
+        0.264769,
+        0.642419,
+        0.412975,
+        0.675158
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · Text similarity",
+    "lines": [
+      "Change vs. random: -3.4 pp",
+      "95% interval: -7.1 to -0.1 pp",
+      "Notes assigned: 11 of 44 pairs"
+    ],
+    "locations": [
+      [
+        0.285117,
+        0.7611
+      ],
+      [
+        0.232425,
+        0.74473,
+        0.331439,
+        0.77747
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Observed-outcome oracle",
+    "lines": [
+      "Change vs. random: +9.9 pp",
+      "95% interval: +3.9 to +13.0 pp",
+      "Notes assigned: 11 of 46 pairs"
+    ],
+    "locations": [
+      [
+        0.904101,
+        0.14723
+      ],
+      [
+        0.819867,
+        0.13086,
+        0.948991,
+        0.1636
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Counterfactual plan probing",
+    "lines": [
+      "Change vs. random: +0.8 pp",
+      "95% interval: -3.5 to +2.9 pp",
+      "Notes assigned: 11 of 46 pairs"
+    ],
+    "locations": [
+      [
+        0.776055,
+        0.249542
+      ],
+      [
+        0.715143,
+        0.233172,
+        0.805892,
+        0.265912
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Probe-based failure risk",
+    "lines": [
+      "Change vs. random: -2.1 pp",
+      "95% interval: -5.8 to +1.7 pp",
+      "Notes assigned: 11 of 46 pairs"
+    ],
+    "locations": [
+      [
+        0.73508,
+        0.351854
+      ],
+      [
+        0.682459,
+        0.335484,
+        0.788585,
+        0.368223
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Text-based failure risk",
+    "lines": [
+      "Change vs. random: +1.2 pp",
+      "95% interval: -2.0 to +4.8 pp",
+      "Notes assigned: 11 of 46 pairs"
+    ],
+    "locations": [
+      [
+        0.781176,
+        0.454165
+      ],
+      [
+        0.736088,
+        0.437795,
+        0.832851,
+        0.470535
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Call-matched forecast",
+    "lines": [
+      "Change vs. random: +0.1 pp",
+      "95% interval: -2.8 to +3.4 pp",
+      "Notes assigned: 11 of 46 pairs"
+    ],
+    "locations": [
+      [
+        0.765811,
+        0.556477
+      ],
+      [
+        0.724702,
+        0.540107,
+        0.812466,
+        0.572847
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · T-learner",
+    "lines": [
+      "Change vs. random: +0.4 pp",
+      "95% interval: -2.9 to +2.7 pp",
+      "Notes assigned: 11 of 46 pairs"
+    ],
+    "locations": [
+      [
+        0.770933,
+        0.658789
+      ],
+      [
+        0.723237,
+        0.642419,
+        0.802762,
+        0.675158
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Text similarity",
+    "lines": [
+      "Change vs. random: -0.6 pp",
+      "95% interval: -1.9 to +2.1 pp",
+      "Notes assigned: 11 of 46 pairs"
+    ],
+    "locations": [
+      [
+        0.755567,
+        0.7611
+      ],
+      [
+        0.738046,
+        0.74473,
+        0.794828,
+        0.77747
+      ]
+    ]
+  }
+]

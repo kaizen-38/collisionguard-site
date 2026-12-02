@@ -1,0 +1,242 @@
+[
+  {
+    "title": "DeepSeek-V4.1-Flash",
+    "lines": [
+      "No note",
+      "Both patches pass alone: 64.1% (84/131)"
+    ],
+    "locations": [
+      [
+        0.080987,
+        0.373381,
+        0.118722,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash",
+    "lines": [
+      "No note",
+      "Strict joint success after merge: 18.3% (24/131)"
+    ],
+    "locations": [
+      [
+        0.121956,
+        0.722123,
+        0.159692,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash",
+    "lines": [
+      "No note",
+      "Both patches pass alone: 52.9% (73/138)"
+    ],
+    "locations": [
+      [
+        0.188802,
+        0.458663,
+        0.226537,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash",
+    "lines": [
+      "No note",
+      "Strict joint success after merge: 17.4% (24/138)"
+    ],
+    "locations": [
+      [
+        0.229771,
+        0.728976,
+        0.267506,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash",
+    "lines": [
+      "No note",
+      "Both patches pass alone: 55.8% (77/138)"
+    ],
+    "locations": [
+      [
+        0.296616,
+        0.436581,
+        0.334352,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash",
+    "lines": [
+      "No note",
+      "Strict joint success after merge: 18.8% (26/138)"
+    ],
+    "locations": [
+      [
+        0.337586,
+        0.718316,
+        0.375321,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B",
+    "lines": [
+      "No note",
+      "Both patches pass alone: 49.2% (63/128)"
+    ],
+    "locations": [
+      [
+        0.404431,
+        0.486836,
+        0.442167,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B",
+    "lines": [
+      "No note",
+      "Strict joint success after merge: 14.8% (19/128)"
+    ],
+    "locations": [
+      [
+        0.445401,
+        0.748773,
+        0.483136,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash",
+    "lines": [
+      "Shared note",
+      "Both patches pass alone: 55.6% (70/126)"
+    ],
+    "locations": [
+      [
+        0.566865,
+        0.438104,
+        0.6046,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash",
+    "lines": [
+      "Shared note",
+      "Strict joint success after merge: 46.8% (59/126)"
+    ],
+    "locations": [
+      [
+        0.607835,
+        0.505111,
+        0.64557,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash",
+    "lines": [
+      "Shared note",
+      "Both patches pass alone: 49.3% (68/138)"
+    ],
+    "locations": [
+      [
+        0.67468,
+        0.486075,
+        0.712415,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash",
+    "lines": [
+      "Shared note",
+      "Strict joint success after merge: 26.1% (36/138)"
+    ],
+    "locations": [
+      [
+        0.71565,
+        0.66273,
+        0.753385,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash",
+    "lines": [
+      "Shared note",
+      "Both patches pass alone: 29.7% (41/138)"
+    ],
+    "locations": [
+      [
+        0.782495,
+        0.635318,
+        0.82023,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash",
+    "lines": [
+      "Shared note",
+      "Strict joint success after merge: 27.5% (38/138)"
+    ],
+    "locations": [
+      [
+        0.823465,
+        0.65207,
+        0.8612,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B",
+    "lines": [
+      "Shared note",
+      "Both patches pass alone: 31.0% (39/126)"
+    ],
+    "locations": [
+      [
+        0.89031,
+        0.625419,
+        0.928045,
+        0.861467
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B",
+    "lines": [
+      "Shared note",
+      "Strict joint success after merge: 15.9% (20/126)"
+    ],
+    "locations": [
+      [
+        0.931279,
+        0.740398,
+        0.969015,
+        0.861467
+      ]
+    ]
+  }
+]

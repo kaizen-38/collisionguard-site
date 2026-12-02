@@ -1,0 +1,968 @@
+[
+  {
+    "title": "DeepSeek-V4.1-Flash · No note",
+    "lines": [
+      "Strict success: 18.3% (24/131)",
+      "Clean merge, tests fail: 6.9% (9/131)",
+      "Merge conflict: 74.8% (98/131)",
+      "Empty or unapplied patch: 0.0% (0/131)"
+    ],
+    "locations": [
+      [
+        0.115139,
+        0.868494
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · No note",
+    "lines": [
+      "Strict success: 18.3% (24/131)"
+    ],
+    "locations": [
+      [
+        0.092116,
+        0.70745,
+        0.138161,
+        0.83131
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · No note",
+    "lines": [
+      "Clean merge, tests fail: 6.9% (9/131)"
+    ],
+    "locations": [
+      [
+        0.092116,
+        0.661003,
+        0.138161,
+        0.70745
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · No note",
+    "lines": [
+      "Merge conflict: 74.8% (98/131)"
+    ],
+    "locations": [
+      [
+        0.092116,
+        0.155241,
+        0.138161,
+        0.661003
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · Shared note",
+    "lines": [
+      "Strict success: 46.8% (59/126)",
+      "Clean merge, tests fail: 33.3% (42/126)",
+      "Merge conflict: 18.3% (23/126)",
+      "Empty or unapplied patch: 1.6% (2/126)"
+    ],
+    "locations": [
+      [
+        0.164426,
+        0.868494
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · Shared note",
+    "lines": [
+      "Strict success: 46.8% (59/126)"
+    ],
+    "locations": [
+      [
+        0.141403,
+        0.514738,
+        0.187448,
+        0.83131
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · Shared note",
+    "lines": [
+      "Clean merge, tests fail: 33.3% (42/126)"
+    ],
+    "locations": [
+      [
+        0.141403,
+        0.289382,
+        0.187448,
+        0.514738
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · Shared note",
+    "lines": [
+      "Merge conflict: 18.3% (23/126)"
+    ],
+    "locations": [
+      [
+        0.141403,
+        0.165973,
+        0.187448,
+        0.289382
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · Shared note",
+    "lines": [
+      "Empty or unapplied patch: 1.6% (2/126)"
+    ],
+    "locations": [
+      [
+        0.141403,
+        0.155241,
+        0.187448,
+        0.165973
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · No note",
+    "lines": [
+      "Strict success: 17.4% (24/138)",
+      "Clean merge, tests fail: 13.0% (18/138)",
+      "Merge conflict: 66.7% (92/138)",
+      "Empty or unapplied patch: 2.9% (4/138)"
+    ],
+    "locations": [
+      [
+        0.244841,
+        0.868494
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · No note",
+    "lines": [
+      "Strict success: 17.4% (24/138)"
+    ],
+    "locations": [
+      [
+        0.221819,
+        0.713733,
+        0.267863,
+        0.83131
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · No note",
+    "lines": [
+      "Clean merge, tests fail: 13.0% (18/138)"
+    ],
+    "locations": [
+      [
+        0.221819,
+        0.62555,
+        0.267863,
+        0.713733
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · No note",
+    "lines": [
+      "Merge conflict: 66.7% (92/138)"
+    ],
+    "locations": [
+      [
+        0.221819,
+        0.174837,
+        0.267863,
+        0.62555
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · No note",
+    "lines": [
+      "Empty or unapplied patch: 2.9% (4/138)"
+    ],
+    "locations": [
+      [
+        0.221819,
+        0.155241,
+        0.267863,
+        0.174837
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Shared note",
+    "lines": [
+      "Strict success: 26.1% (36/138)",
+      "Clean merge, tests fail: 28.3% (39/138)",
+      "Merge conflict: 45.7% (63/138)",
+      "Empty or unapplied patch: 0.0% (0/138)"
+    ],
+    "locations": [
+      [
+        0.294128,
+        0.868494
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Shared note",
+    "lines": [
+      "Strict success: 26.1% (36/138)"
+    ],
+    "locations": [
+      [
+        0.271106,
+        0.654944,
+        0.31715,
+        0.83131
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Shared note",
+    "lines": [
+      "Clean merge, tests fail: 28.3% (39/138)"
+    ],
+    "locations": [
+      [
+        0.271106,
+        0.463881,
+        0.31715,
+        0.654944
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Shared note",
+    "lines": [
+      "Merge conflict: 45.7% (63/138)"
+    ],
+    "locations": [
+      [
+        0.271106,
+        0.155241,
+        0.31715,
+        0.463881
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · No note",
+    "lines": [
+      "Strict success: 18.8% (26/138)",
+      "Clean merge, tests fail: 7.2% (10/138)",
+      "Merge conflict: 60.9% (84/138)",
+      "Empty or unapplied patch: 13.0% (18/138)"
+    ],
+    "locations": [
+      [
+        0.374544,
+        0.868494
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · No note",
+    "lines": [
+      "Strict success: 18.8% (26/138)"
+    ],
+    "locations": [
+      [
+        0.351522,
+        0.703935,
+        0.397566,
+        0.83131
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · No note",
+    "lines": [
+      "Clean merge, tests fail: 7.2% (10/138)"
+    ],
+    "locations": [
+      [
+        0.351522,
+        0.654944,
+        0.397566,
+        0.703935
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · No note",
+    "lines": [
+      "Merge conflict: 60.9% (84/138)"
+    ],
+    "locations": [
+      [
+        0.351522,
+        0.243424,
+        0.397566,
+        0.654944
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · No note",
+    "lines": [
+      "Empty or unapplied patch: 13.0% (18/138)"
+    ],
+    "locations": [
+      [
+        0.351522,
+        0.155241,
+        0.397566,
+        0.243424
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · Shared note",
+    "lines": [
+      "Strict success: 27.5% (38/138)",
+      "Clean merge, tests fail: 34.1% (47/138)",
+      "Merge conflict: 5.8% (8/138)",
+      "Empty or unapplied patch: 32.6% (45/138)"
+    ],
+    "locations": [
+      [
+        0.423831,
+        0.868494
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · Shared note",
+    "lines": [
+      "Strict success: 27.5% (38/138)"
+    ],
+    "locations": [
+      [
+        0.400808,
+        0.645146,
+        0.446853,
+        0.83131
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · Shared note",
+    "lines": [
+      "Clean merge, tests fail: 34.1% (47/138)"
+    ],
+    "locations": [
+      [
+        0.400808,
+        0.414891,
+        0.446853,
+        0.645146
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · Shared note",
+    "lines": [
+      "Merge conflict: 5.8% (8/138)"
+    ],
+    "locations": [
+      [
+        0.400808,
+        0.375698,
+        0.446853,
+        0.414891
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · Shared note",
+    "lines": [
+      "Empty or unapplied patch: 32.6% (45/138)"
+    ],
+    "locations": [
+      [
+        0.400808,
+        0.155241,
+        0.446853,
+        0.375698
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · No note",
+    "lines": [
+      "Strict success: 14.8% (19/128)",
+      "Clean merge, tests fail: 7.8% (10/128)",
+      "Merge conflict: 63.3% (81/128)",
+      "Empty or unapplied patch: 14.1% (18/128)"
+    ],
+    "locations": [
+      [
+        0.504246,
+        0.868494
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · No note",
+    "lines": [
+      "Strict success: 14.8% (19/128)"
+    ],
+    "locations": [
+      [
+        0.481224,
+        0.730956,
+        0.527268,
+        0.83131
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · No note",
+    "lines": [
+      "Clean merge, tests fail: 7.8% (10/128)"
+    ],
+    "locations": [
+      [
+        0.481224,
+        0.678138,
+        0.527268,
+        0.730956
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · No note",
+    "lines": [
+      "Merge conflict: 63.3% (81/128)"
+    ],
+    "locations": [
+      [
+        0.481224,
+        0.250313,
+        0.527268,
+        0.678138
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · No note",
+    "lines": [
+      "Empty or unapplied patch: 14.1% (18/128)"
+    ],
+    "locations": [
+      [
+        0.481224,
+        0.155241,
+        0.527268,
+        0.250313
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · Shared note",
+    "lines": [
+      "Strict success: 15.9% (20/126)",
+      "Clean merge, tests fail: 24.6% (31/126)",
+      "Merge conflict: 48.4% (61/126)",
+      "Empty or unapplied patch: 11.1% (14/126)"
+    ],
+    "locations": [
+      [
+        0.553533,
+        0.868494
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · Shared note",
+    "lines": [
+      "Strict success: 15.9% (20/126)"
+    ],
+    "locations": [
+      [
+        0.530511,
+        0.723997,
+        0.576555,
+        0.83131
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · Shared note",
+    "lines": [
+      "Clean merge, tests fail: 24.6% (31/126)"
+    ],
+    "locations": [
+      [
+        0.530511,
+        0.557663,
+        0.576555,
+        0.723997
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · Shared note",
+    "lines": [
+      "Merge conflict: 48.4% (61/126)"
+    ],
+    "locations": [
+      [
+        0.530511,
+        0.23036,
+        0.576555,
+        0.557663
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · Shared note",
+    "lines": [
+      "Empty or unapplied patch: 11.1% (14/126)"
+    ],
+    "locations": [
+      [
+        0.530511,
+        0.155241,
+        0.576555,
+        0.23036
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · No note",
+    "lines": [
+      "Strict success: 7.2% (10/138)",
+      "Clean merge, tests fail: 8.0% (11/138)",
+      "Merge conflict: 46.4% (64/138)",
+      "Empty or unapplied patch: 38.4% (53/138)"
+    ],
+    "locations": [
+      [
+        0.633949,
+        0.868494
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · No note",
+    "lines": [
+      "Strict success: 7.2% (10/138)"
+    ],
+    "locations": [
+      [
+        0.610927,
+        0.782319,
+        0.656971,
+        0.83131
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · No note",
+    "lines": [
+      "Clean merge, tests fail: 8.0% (11/138)"
+    ],
+    "locations": [
+      [
+        0.610927,
+        0.72843,
+        0.656971,
+        0.782319
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · No note",
+    "lines": [
+      "Merge conflict: 46.4% (64/138)"
+    ],
+    "locations": [
+      [
+        0.610927,
+        0.414891,
+        0.656971,
+        0.72843
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · No note",
+    "lines": [
+      "Empty or unapplied patch: 38.4% (53/138)"
+    ],
+    "locations": [
+      [
+        0.610927,
+        0.155241,
+        0.656971,
+        0.414891
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · Shared note",
+    "lines": [
+      "Strict success: 9.4% (13/138)",
+      "Clean merge, tests fail: 14.5% (20/138)",
+      "Merge conflict: 37.7% (52/138)",
+      "Empty or unapplied patch: 38.4% (53/138)"
+    ],
+    "locations": [
+      [
+        0.683236,
+        0.868494
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · Shared note",
+    "lines": [
+      "Strict success: 9.4% (13/138)"
+    ],
+    "locations": [
+      [
+        0.660214,
+        0.767622,
+        0.706258,
+        0.83131
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · Shared note",
+    "lines": [
+      "Clean merge, tests fail: 14.5% (20/138)"
+    ],
+    "locations": [
+      [
+        0.660214,
+        0.669641,
+        0.706258,
+        0.767622
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · Shared note",
+    "lines": [
+      "Merge conflict: 37.7% (52/138)"
+    ],
+    "locations": [
+      [
+        0.660214,
+        0.414891,
+        0.706258,
+        0.669641
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · Shared note",
+    "lines": [
+      "Empty or unapplied patch: 38.4% (53/138)"
+    ],
+    "locations": [
+      [
+        0.660214,
+        0.155241,
+        0.706258,
+        0.414891
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · No note",
+    "lines": [
+      "Strict success: 11.7% (15/128)",
+      "Clean merge, tests fail: 3.9% (5/128)",
+      "Merge conflict: 39.8% (51/128)",
+      "Empty or unapplied patch: 44.5% (57/128)"
+    ],
+    "locations": [
+      [
+        0.763651,
+        0.868494
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · No note",
+    "lines": [
+      "Strict success: 11.7% (15/128)"
+    ],
+    "locations": [
+      [
+        0.740629,
+        0.752083,
+        0.786674,
+        0.83131
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · No note",
+    "lines": [
+      "Clean merge, tests fail: 3.9% (5/128)"
+    ],
+    "locations": [
+      [
+        0.740629,
+        0.725674,
+        0.786674,
+        0.752083
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · No note",
+    "lines": [
+      "Merge conflict: 39.8% (51/128)"
+    ],
+    "locations": [
+      [
+        0.740629,
+        0.456303,
+        0.786674,
+        0.725674
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · No note",
+    "lines": [
+      "Empty or unapplied patch: 44.5% (57/128)"
+    ],
+    "locations": [
+      [
+        0.740629,
+        0.155241,
+        0.786674,
+        0.456303
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · Shared note",
+    "lines": [
+      "Strict success: 11.1% (14/126)",
+      "Clean merge, tests fail: 15.9% (20/126)",
+      "Merge conflict: 32.5% (41/126)",
+      "Empty or unapplied patch: 40.5% (51/126)"
+    ],
+    "locations": [
+      [
+        0.812938,
+        0.868494
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · Shared note",
+    "lines": [
+      "Strict success: 11.1% (14/126)"
+    ],
+    "locations": [
+      [
+        0.789916,
+        0.756191,
+        0.83596,
+        0.83131
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · Shared note",
+    "lines": [
+      "Clean merge, tests fail: 15.9% (20/126)"
+    ],
+    "locations": [
+      [
+        0.789916,
+        0.648879,
+        0.83596,
+        0.756191
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · Shared note",
+    "lines": [
+      "Merge conflict: 32.5% (41/126)"
+    ],
+    "locations": [
+      [
+        0.789916,
+        0.428888,
+        0.83596,
+        0.648879
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · Shared note",
+    "lines": [
+      "Empty or unapplied patch: 40.5% (51/126)"
+    ],
+    "locations": [
+      [
+        0.789916,
+        0.155241,
+        0.83596,
+        0.428888
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · No note",
+    "lines": [
+      "Strict success: 41.3% (57/138)",
+      "Clean merge, tests fail: 18.8% (26/138)",
+      "Merge conflict: 34.8% (48/138)",
+      "Empty or unapplied patch: 5.1% (7/138)"
+    ],
+    "locations": [
+      [
+        0.893354,
+        0.868494
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · No note",
+    "lines": [
+      "Strict success: 41.3% (57/138)"
+    ],
+    "locations": [
+      [
+        0.870332,
+        0.552064,
+        0.916376,
+        0.83131
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · No note",
+    "lines": [
+      "Clean merge, tests fail: 18.8% (26/138)"
+    ],
+    "locations": [
+      [
+        0.870332,
+        0.424689,
+        0.916376,
+        0.552064
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · No note",
+    "lines": [
+      "Merge conflict: 34.8% (48/138)"
+    ],
+    "locations": [
+      [
+        0.870332,
+        0.189535,
+        0.916376,
+        0.424689
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · No note",
+    "lines": [
+      "Empty or unapplied patch: 5.1% (7/138)"
+    ],
+    "locations": [
+      [
+        0.870332,
+        0.155241,
+        0.916376,
+        0.189535
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · Shared note",
+    "lines": [
+      "Strict success: 28.3% (39/138)",
+      "Clean merge, tests fail: 40.6% (56/138)",
+      "Merge conflict: 28.3% (39/138)",
+      "Empty or unapplied patch: 2.9% (4/138)"
+    ],
+    "locations": [
+      [
+        0.942641,
+        0.868494
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · Shared note",
+    "lines": [
+      "Strict success: 28.3% (39/138)"
+    ],
+    "locations": [
+      [
+        0.919619,
+        0.640247,
+        0.965663,
+        0.83131
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · Shared note",
+    "lines": [
+      "Clean merge, tests fail: 40.6% (56/138)"
+    ],
+    "locations": [
+      [
+        0.919619,
+        0.3659,
+        0.965663,
+        0.640247
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · Shared note",
+    "lines": [
+      "Merge conflict: 28.3% (39/138)"
+    ],
+    "locations": [
+      [
+        0.919619,
+        0.174837,
+        0.965663,
+        0.3659
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · Shared note",
+    "lines": [
+      "Empty or unapplied patch: 2.9% (4/138)"
+    ],
+    "locations": [
+      [
+        0.919619,
+        0.155241,
+        0.965663,
+        0.174837
+      ]
+    ]
+  }
+]
