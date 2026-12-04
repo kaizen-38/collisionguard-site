@@ -1,0 +1,240 @@
+[
+  {
+    "title": "DeepSeek-V4.1-Flash · Conflict-free with both patches applied",
+    "lines": [
+      "No note: 25.2% (33/131)",
+      "Shared note: 81.5% (101/124)"
+    ],
+    "locations": [
+      [
+        0.278656,
+        0.209542
+      ],
+      [
+        0.472194,
+        0.209542
+      ]
+    ]
+  },
+  {
+    "title": "DeepSeek-V4.1-Flash · Strict success among clean merges",
+    "lines": [
+      "No note: 72.7% (24/33)",
+      "Shared note: 58.4% (59/101)"
+    ],
+    "locations": [
+      [
+        0.862636,
+        0.209542
+      ],
+      [
+        0.813119,
+        0.209542
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Conflict-free with both patches applied",
+    "lines": [
+      "No note: 31.3% (42/134)",
+      "Shared note: 54.3% (75/138)"
+    ],
+    "locations": [
+      [
+        0.299821,
+        0.290528
+      ],
+      [
+        0.378957,
+        0.290528
+      ]
+    ]
+  },
+  {
+    "title": "GLM-5.3-Flash · Strict success among clean merges",
+    "lines": [
+      "No note: 57.1% (24/42)",
+      "Shared note: 48.0% (36/75)"
+    ],
+    "locations": [
+      [
+        0.808714,
+        0.290528
+      ],
+      [
+        0.77708,
+        0.290528
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · Conflict-free with both patches applied",
+    "lines": [
+      "No note: 30.0% (36/120)",
+      "Shared note: 91.4% (85/93)"
+    ],
+    "locations": [
+      [
+        0.2952,
+        0.371514
+      ],
+      [
+        0.506409,
+        0.371514
+      ]
+    ]
+  },
+  {
+    "title": "MiMo-V2.6-Flash · Strict success among clean merges",
+    "lines": [
+      "No note: 72.2% (26/36)",
+      "Shared note: 44.7% (38/85)"
+    ],
+    "locations": [
+      [
+        0.860889,
+        0.371514
+      ],
+      [
+        0.765682,
+        0.371514
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · Conflict-free with both patches applied",
+    "lines": [
+      "No note: 26.4% (29/110)",
+      "Shared note: 45.5% (51/112)"
+    ],
+    "locations": [
+      [
+        0.282691,
+        0.4525
+      ],
+      [
+        0.348643,
+        0.4525
+      ]
+    ]
+  },
+  {
+    "title": "Qwen3.6-35B-A3B · Strict success among clean merges",
+    "lines": [
+      "No note: 65.5% (19/29)",
+      "Shared note: 39.2% (20/51)"
+    ],
+    "locations": [
+      [
+        0.83769,
+        0.4525
+      ],
+      [
+        0.746686,
+        0.4525
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · Conflict-free with both patches applied",
+    "lines": [
+      "No note: 24.7% (21/85)",
+      "Shared note: 38.8% (33/85)"
+    ],
+    "locations": [
+      [
+        0.276988,
+        0.533486
+      ],
+      [
+        0.325553,
+        0.533486
+      ]
+    ]
+  },
+  {
+    "title": "Devstral 2 123B · Strict success among clean merges",
+    "lines": [
+      "No note: 47.6% (10/21)",
+      "Shared note: 39.4% (13/33)"
+    ],
+    "locations": [
+      [
+        0.775762,
+        0.533486
+      ],
+      [
+        0.747303,
+        0.533486
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · Conflict-free with both patches applied",
+    "lines": [
+      "No note: 28.2% (20/71)",
+      "Shared note: 45.3% (34/75)"
+    ],
+    "locations": [
+      [
+        0.288901,
+        0.614472
+      ],
+      [
+        0.347947,
+        0.614472
+      ]
+    ]
+  },
+  {
+    "title": "MiniMax-M3 · Strict success among clean merges",
+    "lines": [
+      "No note: 75.0% (15/20)",
+      "Shared note: 41.2% (14/34)"
+    ],
+    "locations": [
+      [
+        0.8705,
+        0.614472
+      ],
+      [
+        0.753471,
+        0.614472
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · Conflict-free with both patches applied",
+    "lines": [
+      "No note: 63.4% (83/131)",
+      "Shared note: 70.9% (95/134)"
+    ],
+    "locations": [
+      [
+        0.409954,
+        0.695458
+      ],
+      [
+        0.435881,
+        0.695458
+      ]
+    ]
+  },
+  {
+    "title": "Kimi-K2.7-Code · Strict success among clean merges",
+    "lines": [
+      "No note: 68.7% (57/83)",
+      "Shared note: 41.1% (39/95)"
+    ],
+    "locations": [
+      [
+        0.848614,
+        0.695458
+      ],
+      [
+        0.753042,
+        0.695458
+      ]
+    ]
+  }
+]

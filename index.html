@@ -37,7 +37,7 @@
       </p>
       <img class="affiliation" src="static/logos/asu.png" width="400" height="72" alt="ASU">
       <div class="hero-actions">
-        <a class="button button-dark" href="static/collisionguard.pdf">
+        <a class="button button-dark" href="static/collisionguard.pdf?v=analysis">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h5M9 12h6m-6 4h6"/></svg>
           Read the paper
         </a>
@@ -61,8 +61,8 @@
       <div class="shell">
         <div class="reading">
           <h2 id="overview-title">Abstract</h2>
-          <p>Can one short note help two coding agents work in parallel? We compare two conditions on CooperBench: agents receive either their feature request alone or the request plus a shared note of at most 150 words. The agents work in isolated containers from the same repository revision, and we test both features after merging their patches.</p>
-          <p>The effect varies by model. The note improved paired strict joint success by <strong>25.0 percentage points</strong> for DeepSeek and reduced it by <strong>13.0 points</strong> for Kimi. Across five models, none of the 456 trials without <a href="#mechanism">measured edit overlap</a> produced a merge conflict. This motivates CollisionGuard, a selector that compares agents’ plans before coding to decide which pairs should receive a note.</p>
+          <p>Can one short note help two coding agents work in parallel? We compare two conditions on 46 task pairs from 10 repositories in the CooperBench Flash subset. Agents receive either their feature request alone or the request plus a shared note of at most 150 words. The agents work in isolated containers from the same repository revision, and we test both features after merging their patches.</p>
+          <p>The note reduced conflicts across all seven worker configurations. In each, a smaller share of clean merges passed both test suites with the note. Paired strict joint success rose <strong>25.0 percentage points</strong> for DeepSeek and fell <strong>13.0 points</strong> for Kimi. CollisionGuard compares agents’ plans before coding to decide which pairs should receive a note.</p>
         </div>
       </div>
     </section>
@@ -70,14 +70,14 @@
     <section id="results" class="section shell" aria-labelledby="results-title">
       <div class="section-heading">
         <h2 id="results-title">Model benchmarking</h2>
-        <p>DeepSeek sees the largest gain. Kimi starts with the highest success rate and sees the largest drop after receiving the note.</p>
+        <p>DeepSeek had the largest paired gain. Kimi had the highest no-note success in this setup and the largest paired loss. DeepSeek’s effect was nonnegative in all ten repositories and Kimi’s was negative in seven.</p>
       </div>
       <p class="chart-instructions" id="chart-instructions" hidden>Hover or tap any chart mark for the numbers. With a keyboard, Tab into a chart and use the arrow keys.</p>
 
       <figure class="benchmark">
         <div class="chart-card">
           <div class="chart-header">
-            <h3>Strict joint success by worker model</h3>
+            <h3>Strict joint success by worker configuration</h3>
             <div class="chart-controls" role="group" aria-label="Benchmark metric" hidden>
               <button type="button" data-chart="rates" aria-pressed="true">Trial rates</button>
               <button type="button" data-chart="effect" aria-pressed="false">Paired effect</button>
@@ -99,40 +99,40 @@
             <div class="table-scroll" tabindex="0" role="region" aria-label="Model results table">
               <table>
                 <caption class="sr-only">Strict joint success by model and condition, with pair-level effects</caption>
-                <thead><tr><th scope="col">Worker model</th><th scope="col">No note</th><th scope="col">Shared note</th><th scope="col">Paired Δ</th><th scope="col">95% CI</th><th scope="col">Pairs better / worse</th></tr></thead>
+                <thead><tr><th scope="col">Worker configuration</th><th scope="col">No note</th><th scope="col">Shared note</th><th scope="col">Paired Δ</th><th scope="col">95% CI</th><th scope="col">Matched pairs</th><th scope="col">Pairs better / worse</th></tr></thead>
                 <tbody>
                   <tr>
                     <th scope="row"><span class="model"><img src="static/logos/deepseek-color.svg" width="26" height="26" alt=""><span><strong>DeepSeek-V4.1-Flash</strong><small>DeepSeek</small></span></span></th>
-                    <td>18.3% <small>(24/131)</small></td><td>46.8% <small>(59/126)</small></td><td>+25.0 pp</td><td>[+16.1, +36.2]</td><td>16 / 0</td>
+                    <td>18.3% <small>(24/131)</small></td><td>46.8% <small>(59/126)</small></td><td>+25.0 pp</td><td>[+16.1, +36.2]</td><td>44</td><td>16 / 0</td>
                   </tr>
                   <tr>
                     <th scope="row"><span class="model"><img src="static/logos/zai.svg" width="26" height="26" alt=""><span><strong>GLM-5.3-Flash</strong><small>Z.ai</small></span></span></th>
-                    <td>17.4% <small>(24/138)</small></td><td>26.1% <small>(36/138)</small></td><td>+8.7 pp</td><td>[+2.7, +13.3]</td><td>10 / 4</td>
+                    <td>17.4% <small>(24/138)</small></td><td>26.1% <small>(36/138)</small></td><td>+8.7 pp</td><td>[+2.7, +13.3]</td><td>46</td><td>10 / 4</td>
                   </tr>
                   <tr>
                     <th scope="row"><span class="model"><img src="static/logos/xiaomi.svg" width="26" height="26" alt=""><span><strong>MiMo-V2.6-Flash</strong><small>Xiaomi</small></span></span></th>
-                    <td>18.8% <small>(26/138)</small></td><td>27.5% <small>(38/138)</small></td><td>+8.7 pp</td><td>[−3.4, +16.0]</td><td>12 / 5</td>
+                    <td>18.8% <small>(26/138)</small></td><td>27.5% <small>(38/138)</small></td><td>+8.7 pp</td><td>[−3.4, +16.0]</td><td>46</td><td>12 / 5</td>
                   </tr>
                   <tr>
                     <th scope="row"><span class="model"><img src="static/logos/qwen-color.svg" width="26" height="26" alt=""><span><strong>Qwen3.6-35B-A3B</strong><small>Alibaba Cloud</small></span></span></th>
-                    <td>14.8% <small>(19/128)</small></td><td>15.9% <small>(20/126)</small></td><td>+2.2 pp</td><td>[−6.8, +9.4]</td><td>6 / 5</td>
+                    <td>14.8% <small>(19/128)</small></td><td>15.9% <small>(20/126)</small></td><td>+2.2 pp</td><td>[−6.8, +9.4]</td><td>46</td><td>6 / 5</td>
                   </tr>
                   <tr>
                     <th scope="row"><span class="model"><img src="static/logos/mistral-color.svg" width="26" height="26" alt=""><span><strong>Devstral 2 123B</strong><small>Mistral AI</small></span></span></th>
-                    <td>7.2% <small>(10/138)</small></td><td>9.4% <small>(13/138)</small></td><td>+2.2 pp</td><td>[−3.9, +8.1]</td><td>6 / 3</td>
+                    <td>7.2% <small>(10/138)</small></td><td>9.4% <small>(13/138)</small></td><td>+2.2 pp</td><td>[−3.9, +8.1]</td><td>46</td><td>6 / 3</td>
                   </tr>
                   <tr>
                     <th scope="row"><span class="model"><img src="static/logos/minimax-color.svg" width="26" height="26" alt=""><span><strong>MiniMax-M3</strong><small>MiniMax</small></span></span></th>
-                    <td>11.7% <small>(15/128)</small></td><td>11.1% <small>(14/126)</small></td><td>−0.4 pp</td><td>[−7.7, +9.2]</td><td>4 / 3</td>
+                    <td>11.7% <small>(15/128)</small></td><td>11.1% <small>(14/126)</small></td><td>−0.4 pp</td><td>[−7.7, +9.2]</td><td>44</td><td>4 / 3</td>
                   </tr>
                   <tr>
                     <th scope="row"><span class="model"><img src="static/logos/moonshot.svg" width="26" height="26" alt=""><span><strong>Kimi-K2.7-Code</strong><small>Moonshot AI</small></span></span></th>
-                    <td>41.3% <small>(57/138)</small></td><td>28.3% <small>(39/138)</small></td><td>−13.0 pp</td><td>[−25.3, −1.8]</td><td>4 / 12</td>
+                    <td>41.3% <small>(57/138)</small></td><td>28.3% <small>(39/138)</small></td><td>−13.0 pp</td><td>[−25.3, −1.8]</td><td>46</td><td>4 / 12</td>
                   </tr>
                 </tbody>
               </table>
             </div>
-            <p class="source-note">The trial rates use completed runs. Paired effects average the within-pair difference across task pairs. MiniMax’s final run included 254 of 276 eligible trials with an evaluator result. The other 22 are excluded from its rates. The gpt-oss run produced no usable patches under this harness.</p>
+            <p class="source-note">Trial rates use evaluable runs. Paired effects average each task pair’s difference across the matched pairs with evaluable trials in both conditions. MiniMax’s final run included 254 of 276 eligible trials with an evaluator result. The other 22 are excluded from its rates. The gpt-oss run produced no usable patches under this harness.</p>
           </details>
         </div>
         <figcaption><strong>Figure 2. With and without a coordination note.</strong> Trial rates use Wilson 95% intervals. Paired effects use a 95% bootstrap interval clustered by repository. In the paired effect view, filled points mark intervals that exclude zero.</figcaption>
@@ -143,7 +143,7 @@
       <div class="shell">
         <div class="section-heading">
           <h2 id="capability-title">What changes after the merge?</h2>
-          <p>We test each patch alone on the base repository, then test both features on the merged tree. The columns compare how often both features pass separately and how often both pass after merging.</p>
+          <p>We tested each patch alone on the base repository. With the note, both patches passed independently less often across all four retested configurations. The rate fell from 64.1% to 55.6% for DeepSeek and from 49.2% to 31.0% for Qwen.</p>
         </div>
         <figure class="research-figure">
           <div class="figure-image">
@@ -152,7 +152,7 @@
             </div>
             <a class="expand-label" href="static/figs/capability_gap.png?v=2" aria-label="Open the full-size capability gap chart">View full size <span aria-hidden="true">↗</span></a>
           </div>
-          <figcaption><strong>Figure 3. Standalone capability and joint success.</strong> Light bars show both patches passing when tested separately. Dark bars show strict joint success after merging. The note narrowed the gap for DeepSeek, while MiMo and Qwen showed the largest drops in standalone pass rates.</figcaption>
+          <figcaption><strong>Figure 3. Standalone capability and joint success.</strong> Light bars show both patches passing when tested separately. Dark bars show strict joint success after merging. Of 206 clean merges that failed tests, 205 included a patch that failed its own suite on the base revision. Both patches passed separately in the remaining MiMo trial. Kimi has no standalone retests.</figcaption>
         </figure>
       </div>
     </section>
@@ -160,7 +160,7 @@
     <section id="profiles" class="section shell" aria-labelledby="profiles-title">
       <div class="section-heading">
         <h2 id="profiles-title">Outcome profiles</h2>
-        <p>Radar charts show where each model changes. DeepSeek and MiMo gain most on conflict-free merges. Kimi’s clean merges pass both suites less often with the note.</p>
+        <p>DeepSeek and MiMo saw the largest gains in conflict-free merges among trials where both patches applied. All seven configurations had lower success rates among clean merges with the note.</p>
       </div>
       <figure class="research-figure">
         <div class="figure-image">
@@ -185,9 +185,20 @@
     <section id="mechanism" class="section section-tint" aria-labelledby="mechanism-title">
       <div class="shell">
         <div class="section-heading">
-          <h2 id="mechanism-title">Edit overlap and merge conflicts</h2>
-          <p>A <strong>hunk</strong> is a block in a Git diff that contains edits and nearby context. We count two hunks as overlapping when their line ranges in the original file intersect or come within a three-line tolerance. For example, hunks covering lines 40–48 and 45–52 in the same file overlap.</p>
-          <p>Across five models, Git reported conflicts in 71% of trials with measured overlap (626 of 883) and in 0 of 456 without measured overlap.</p>
+          <h2 id="mechanism-title">Fewer conflicts, more clean merges that fail tests</h2>
+          <p>With the note, clean merges passed both suites less often in all seven configurations. DeepSeek fell from 72.7% to 58.4%, and Kimi from 68.7% to 41.1%. DeepSeek’s much larger increase in clean merges outweighed that decline. Kimi’s smaller increase did not.</p>
+        </div>
+        <figure class="research-figure">
+          <div class="figure-image">
+            <div class="figure-scroll" tabindex="0" role="region" aria-label="Merge and test outcomes chart" data-chart-data="static/figs/merge_test_tradeoff.json">
+              <img src="static/figs/merge_test_tradeoff.png" width="1540" height="410" loading="lazy" alt="For all seven configurations, clean merge rates rise among trials where both patches apply and strict success falls among clean merges.">
+            </div>
+            <a class="expand-label" href="static/figs/merge_test_tradeoff.png" aria-label="Open the full-size merge and test outcomes chart">View full size <span aria-hidden="true">↗</span></a>
+          </div>
+          <figcaption><strong>Figure 6. Merge and test outcomes with the note.</strong> The left panel uses trials where both patches applied. The right panel uses clean merges. Both panels describe outcomes among the trials that reached each stage.</figcaption>
+        </figure>
+        <div class="reading">
+          <p>As a check on measured edit overlap, Git reported conflicts in 626 of 883 trials with overlapping hunks (70.9%) and in 0 of 456 without measured overlap. A hunk is a block in a Git diff. This analysis treats two hunks in the same file as overlapping when their original line ranges intersect or come within three lines.</p>
         </div>
         <figure class="research-figure">
           <div class="figure-image">
@@ -196,7 +207,7 @@
             </div>
             <a class="expand-label" href="static/figs/mechanism.png?v=2" aria-label="Open the full-size edit-overlap chart">View full size <span aria-hidden="true">↗</span></a>
           </div>
-          <figcaption><strong>Figure 6. Edit overlap and merge conflict.</strong> The left panel pools trials by overlap category. The right compares how much the note reduces overlap with how much it changes strict joint success for each model.</figcaption>
+          <figcaption><strong>Figure 7. Edit overlap and merge conflict.</strong> The left panel pools trials by overlap category. The right compares how much the note reduces overlap with how much it changes strict joint success for each model.</figcaption>
         </figure>
         <figure class="research-figure">
           <div class="figure-image">
@@ -205,7 +216,7 @@
             </div>
             <a class="expand-label" href="static/figs/failure_composition.png?v=2" aria-label="Open the full-size trial outcome breakdown">View full size <span aria-hidden="true">↗</span></a>
           </div>
-          <figcaption><strong>Figure 7. Where trials end.</strong> Merge conflicts were less frequent with a note across all seven workers. For MiniMax, clean merges rose from 15.6% to 27.0%, while strict joint success stayed near 11%. The run team reported that every MiniMax patch failure involved an agent reaching the 100-step cap without submitting.</figcaption>
+          <figcaption><strong>Figure 8. Where trials end.</strong> With a note, merge conflicts were less frequent and clean merges that failed tests were more frequent across all seven configurations. For MiniMax, clean merges rose from 15.6% to 27.0%, while strict joint success stayed near 11%. The run team reported that every MiniMax patch failure involved an agent reaching the 100-step cap without submitting.</figcaption>
         </figure>
       </div>
     </section>
@@ -213,7 +224,7 @@
     <section id="selector" class="section shell" aria-labelledby="selector-title">
       <div class="section-heading">
         <h2 id="selector-title">Where should the note go?</h2>
-        <p>CollisionGuard compares each pair’s plans with and without the note before the agents write code. In a replay of recorded trials, its plan-based ranking improved DeepSeek’s success rate over random allocation at the same note budget. The estimate for GLM was less conclusive.</p>
+        <p>At a 25% note budget in repository-held-out replay, binary CPP gained 4.9 percentage points over expected random allocation for DeepSeek (95% CI 1.1 to 8.3), matching the point estimate of probe-based risk. GLM gained 0.8 points (95% CI −3.5 to 2.9).</p>
       </div>
       <figure class="research-figure">
         <div class="figure-image">
@@ -222,7 +233,7 @@
           </div>
           <a class="expand-label" href="static/figs/selector.png?v=2" aria-label="Open the full-size note allocation chart">View full size <span aria-hidden="true">↗</span></a>
         </div>
-        <figcaption><strong>Figure 8. Selective note allocation.</strong> Counterfactual Plan Probing (CPP) grades feature coverage and compatibility. The chart compares it with other policies in repository-held-out replay with 11 notes per model. The error bars show 95% intervals around the change from expected random allocation.</figcaption>
+        <figcaption><strong>Figure 9. Selective note allocation.</strong> GLM-5.3-Flash assessed the plans for both workers with condition labels hidden. Binary CPP scores a plan pairing as one when both plans cover their requirements and are compatible. The chart compares policies in repository-held-out replay with 11 notes per configuration. The error bars show 95% intervals around the change from expected random allocation.</figcaption>
       </figure>
       <div id="observed-harm" class="reading harm-replay">
         <h3>Which policies gave notes to pairs that did worse?</h3>
@@ -244,7 +255,7 @@
               </tbody>
             </table>
           </div>
-          <p class="source-note">DeepSeek contributed zero pairs with lower observed success. GLM contributed four and MiMo five. At 25%, each policy selected 11 pairs per worker. These counts describe the recorded trials. <a href="https://github.com/Nishit24113/CollisionGuard/commit/0a8bd920c3ee9c9f3c8be9d4865d174af7e6e01f">Source and per-model counts</a></p>
+          <p class="source-note">DeepSeek contributed zero pairs with lower observed success. GLM contributed four and MiMo five. At 25%, each policy selected 11 pairs per worker. These counts describe the recorded trials. <a href="https://github.com/Nishit24113/CollisionGuard/blob/main/results/harm_analysis.md">Source and per-model counts</a></p>
         </details>
       </div>
     </section>

@@ -113,7 +113,7 @@
         <circle cx="271" cy="493" r="2.8"/>
       </g>
       <text x="300" y="489" font-size="20" font-weight="700">Merge + evaluate</text>
-      <text x="357" y="511" text-anchor="middle" font-size="13" fill="#505d71">Patches apply → Clean git merge → Both hidden suites pass</text>
+      <text x="357" y="511" text-anchor="middle" font-size="13" fill="#505d71">Apply both patches, merge cleanly, and pass both hidden suites</text>
       <rect x="266" y="520" width="182" height="27" rx="13.5" fill="#e8f5ec" stroke="#badfca"/>
       <path d="m281 533 3 3 5-6" fill="none" stroke="#25734f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="296" y="538" font-size="13" font-weight="700" fill="#205c42">Strict joint success</text>
